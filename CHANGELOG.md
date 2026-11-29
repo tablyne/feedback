@@ -2,6 +2,22 @@
 
 All notable changes to Tablyne, newest first. Every release is a beta. Downloads and checksums: [Releases](https://github.com/tablyne/feedback/releases) or <https://tablyne.com/download/>.
 
+## 1.6.0 — 2026-11-29
+
+Tablyne v1.6.0 (beta). A free mode after the trial.
+
+### License
+
+- When the 14-day trial ends without a license, Tablyne no longer locks. It keeps working in a free mode, one tab at a time: all supported databases, unlimited connections, the grid with staged edits and safe mode, the console, Structure and DDL, the ERD on screen and copy to the clipboard. The free mode can be used for any purpose, including commercial work.
+- Pro adds unlimited tabs, export to file, import, dumps, restores and backups, schema diff and data compare, copying data between connections, ERD export, the AI assistant and the MCP bridge for agents. Each of these shows a Pro badge in the free mode and explains what it needs instead of failing.
+- Tabs you already had open stay open, with their drafts and staged edits. Only one works at a time; close it and the next one takes its place.
+- The free mode starts the moment the trial ends, without restarting the app.
+- In the free mode you can still delete DynamoDB backups and turn off point-in-time recovery, so nothing keeps costing you.
+
+### Linux
+
+- The .deb and the .rpm add the signed Tablyne repository when installed, so new versions arrive with apt upgrade or dnf upgrade.
+
 ## 1.5.3 — 2026-11-28
 
 Tablyne v1.5.3 (beta). Ready for the Microsoft Store.
