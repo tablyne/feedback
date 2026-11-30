@@ -2,6 +2,16 @@
 
 All notable changes to Tablyne, newest first. Every release is a beta. Downloads and checksums: [Releases](https://github.com/tablyne/feedback/releases) or <https://tablyne.com/download/>.
 
+## 1.6.2 — 2026-11-30
+
+Tablyne v1.6.2 (beta). Licenses that stay Pro offline, with warnings.
+
+### License
+
+- A license can stay offline for up to 30 days. The app warns 7 days before that and when it happens, and a connection renews it in the background.
+- If a gift license with an end date expires and you also bought Pro with the same email, the app switches to the purchased license on its own.
+- License checks are more reliable: if a renewed license gets lost on the way, the next check delivers it again.
+
 ## 1.6.1 — 2026-11-30
 
 Tablyne v1.6.1 (beta). Column functions in every grid, and a calmer header.
