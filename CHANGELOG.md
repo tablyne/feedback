@@ -2,6 +2,27 @@
 
 All notable changes to Tablyne, newest first. Every release is a beta. Downloads and checksums: [Releases](https://github.com/tablyne/feedback/releases) or <https://tablyne.com/download/>.
 
+## 1.6.1 — 2026-11-30
+
+Tablyne v1.6.1 (beta). Column functions in every grid, and a calmer header.
+
+### Grid
+
+- Clicking a column header only sorts it. It no longer selects and highlights the whole column. To select a column, use Ctrl+click (Cmd+click on a Mac) or Ctrl+Space.
+- The Σ button next to search opens column functions in every table grid and query result: SUM, AVG, MIN, MAX, COUNT rows, COUNT non-null and DISTINCT. The result always says what it covers.
+- Sums and averages of decimal values are exact, even with more digits than a float can hold. The full value is in the tooltip and goes to the clipboard.
+- Results follow your staged edits, and rows marked for deletion stay out. MIN and MAX work on text and dates, nested DynamoDB attributes are read like the cell shows them, and a DISTINCT that hits its limit says so.
+- In DynamoDB, the whole-table total asks before it scans, shows the read capacity it used and stops when you close it or switch tabs.
+- An exact row count shows how long it has been counting, with a Stop waiting button next to it.
+
+### License
+
+- When a license is extended, the new date reaches the app on its next online check, without pasting the key again.
+
+### Linux
+
+- The .deb and the .rpm now depend on ca-certificates, so adding the Tablyne repository never breaks apt-get update on minimal systems.
+
 ## 1.6.0 — 2026-11-29
 
 Tablyne v1.6.0 (beta). A free mode after the trial.
