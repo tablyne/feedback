@@ -2,6 +2,23 @@
 
 All notable changes to Tablyne, newest first. Every release is a beta. Downloads and checksums: [Releases](https://github.com/tablyne/feedback/releases) or <https://tablyne.com/download/>.
 
+## 1.7.0 — 2026-12-03
+
+Tablyne v1.7.0 (beta). A cleaner SQL editor and a model picker for the AI.
+
+### SQL editor
+
+- Tabs show the connection badge and the database icon only when the open tabs use different connections or databases. With one connection, a tab is just its title.
+- The transaction mode moved to the status bar as "Auto-commit ▾", next to the connection name. Manual mode opens a transaction from there; Commit and Rollback close it.
+- The toolbar keeps Run, Format, Explain and "Ask AI" (Ctrl+I), with fewer separators.
+
+### AI
+
+- The AI panel has a model picker. For Claude, Haiku 5.5 is marked Recommended and Opus 5.5 Most capable; each option says how fast and how costly it is. The choice is saved and used for the next requests.
+- The picker lists only the models your key can use, and has shortcuts to switch provider and manage keys.
+- Presets updated for Anthropic, OpenAI and Google.
+- Models that think before answering (such as Claude Haiku 5.5) get room for a full answer. A cut-off answer and an error from the provider now show a clear message.
+
 ## 1.6.2 — 2026-11-30
 
 Tablyne v1.6.2 (beta). Licenses that stay Pro offline, with warnings.
