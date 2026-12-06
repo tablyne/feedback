@@ -2,6 +2,19 @@
 
 All notable changes to Tablyne, newest first. Every release is a beta. Downloads and checksums: [Releases](https://github.com/tablyne/feedback/releases) or <https://tablyne.com/download/>.
 
+## 1.7.1 — 2026-12-05
+
+Tablyne v1.7.1 (beta). A weekly feature summary in telemetry, and a safer SQL grid.
+
+### Telemetry
+
+- When telemetry is on, the app sends a weekly summary of which features you reached, such as a dump, a restore, a schema diff, a data compare, MCP or the AI. It carries no data, queries or names. The privacy policy describes it.
+- Turning telemetry off in Settings deletes the summary that was waiting to be sent.
+
+### Data grid
+
+- In MySQL and SQLite, if a tab switches to another table while edits are pending, the edits are discarded with a notice instead of being applied to the new table.
+
 ## 1.7.0 — 2026-12-03
 
 Tablyne v1.7.0 (beta). A cleaner SQL editor and a model picker for the AI.
