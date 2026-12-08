@@ -2,6 +2,26 @@
 
 All notable changes to Tablyne, newest first. Every release is a beta. Downloads and checksums: [Releases](https://github.com/tablyne/feedback/releases) or <https://tablyne.com/download/>.
 
+## 1.7.2 — 2026-12-08
+
+Tablyne v1.7.2 (beta). Fewer Keychain prompts on macOS, and a steadier data grid.
+
+### Security
+
+- macOS: the app reads each saved password from the Keychain once per session instead of on every query, so the system prompt shows up far less often. If you deny it, the app does not ask again on its own for 30 seconds. macOS can still ask again after an update.
+
+### Data grid
+
+- Clicking a cell focuses the grid right away. A key pressed just after the click no longer goes to the table list on the side.
+
+### Connections
+
+- Opening a table from a Tablyne link that does not name the database uses the tab that is already open instead of creating a second one.
+
+### Telemetry
+
+- When you lower the telemetry level, the app sends one last notice of that change, with no data, queries or names. The privacy policy describes it.
+
 ## 1.7.1 — 2026-12-05
 
 Tablyne v1.7.1 (beta). A weekly feature summary in telemetry, and a safer SQL grid.
