@@ -2,6 +2,31 @@
 
 All notable changes to Tablyne, newest first. Every release is a beta. Downloads and checksums: [Releases](https://github.com/tablyne/feedback/releases) or <https://tablyne.com/download/>.
 
+## 1.7.3 — 2026-12-19
+
+Tablyne v1.7.3 (beta). A Cancel you can count on, and fixes for ClickHouse and the command palette.
+
+### Queries
+
+- Cancel works in MySQL, SQL Server, MongoDB, PostgreSQL and value search even while the query is still waiting for a connection. A query you cancel is no longer sent to the server afterwards.
+- In PostgreSQL, Cancel also stops EXPLAIN, cursor fetches and the reads behind the data grid.
+
+### ClickHouse
+
+- When the server refuses to enable editing on an existing table, the app stops offering the button.
+
+### Command palette
+
+- An open list now shows tables that finish loading after it opened, instead of staying empty.
+
+### License
+
+- A license bought before January 1, 2027 in any time zone, even at 23:59 on December 31, keeps receiving updates, as the site promises.
+
+### Telemetry
+
+- Error reports from the interface now include where in the app's own code the error happened (file, line and column). They still carry no data, queries or names.
+
 ## 1.7.2 — 2026-12-08
 
 Tablyne v1.7.2 (beta). Fewer Keychain prompts on macOS, and a steadier data grid.
