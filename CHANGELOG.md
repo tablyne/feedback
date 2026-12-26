@@ -2,6 +2,16 @@
 
 All notable changes to Tablyne, newest first. Every release is a beta. Downloads and checksums: [Releases](https://github.com/tablyne/feedback/releases) or <https://tablyne.com/download/>.
 
+## 1.7.4 — 2026-12-26
+
+Tablyne v1.7.4 (beta). On macOS, Tablyne now opens like any other app.
+
+### macOS
+
+- Tablyne is now signed with an Apple Developer ID and notarized by Apple. A fresh install opens without a trip to Privacy & Security and without a Terminal command.
+- The pg_dump, pg_restore and psql that come with the app are signed too.
+- After this update, macOS may ask once whether Tablyne can use the passwords it already saved in your Keychain. Choose Always Allow.
+
 ## 1.7.3 — 2026-12-19
 
 Tablyne v1.7.3 (beta). A Cancel you can count on, and fixes for ClickHouse and the command palette.
