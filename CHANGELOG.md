@@ -2,6 +2,17 @@
 
 All notable changes to Tablyne, newest first. Every release is a beta. Downloads and checksums: [Releases](https://github.com/tablyne/feedback/releases) or <https://tablyne.com/download/>.
 
+## 1.7.5 — 2026-12-27
+
+Tablyne v1.7.5 (beta). Much lighter on memory, above all on macOS.
+
+### Memory
+
+- Large query results reach the screen without a memory spike. On a Mac, a 100 MB result now peaks at about 450 MB in the interface instead of 2.3 GB, and shows up sooner.
+- macOS: table tabs you are not looking at release the memory of their grid. With 12 table tabs on a large Retina window, the interface uses less than half of what it did.
+- Tabs restored at startup load only when you open them.
+- The limit on query results kept in memory now counts what each cell really takes.
+
 ## 1.7.4 — 2026-12-26
 
 Tablyne v1.7.4 (beta). On macOS, Tablyne now opens like any other app.
