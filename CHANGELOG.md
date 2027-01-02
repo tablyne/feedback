@@ -2,6 +2,46 @@
 
 All notable changes to Tablyne, newest first. Every release is a beta. Downloads and checksums: [Releases](https://github.com/tablyne/feedback/releases) or <https://tablyne.com/download/>.
 
+## 1.8.1 — 2027-01-02
+
+Tablyne v1.8.1 (beta). A release of corrections: safer saves, and imports and exports that say exactly what happened.
+
+### Sessions and transactions
+
+- When a command gets no answer from the server, Tablyne says the result is uncertain, blocks a blind retry and reads the current state again before a new review. This now covers structure changes, users and maintenance.
+- MySQL and SQL Server: the open transaction indicator follows the real state when a run is refused or the session drops.
+
+### Import and export
+
+- An import that stops halfway tells you how many rows stayed, in the databases that cannot undo it.
+- ClickHouse and SQL Server: canceling an import can no longer save only the part already read.
+- PostgreSQL: SQL exports, imports and table copies with explicit ids also advance the sequence, so the next insert does not collide.
+- An export of several tables that fails halfway lists the files already replaced, and a failed XLSX no longer ruins the previous file.
+- Import no longer drops values, columns or characters without telling you.
+
+### Data grid
+
+- Delete and insert in the same save now run in the right order (PostgreSQL, MySQL, SQLite).
+- MySQL: FLOAT values are exact, and CALL shows every result set.
+- SQL Server: fixes for sql_variant, spatial values with Z and M, and invalid Unicode.
+- PostgreSQL: switching tabs no longer erases unsaved text of a view, routine or sequence.
+
+### Files and connections
+
+- SQL files are saved in one step and keep their encoding and line endings. Your AWS credentials file gets the same care.
+- Saving connections in two windows at once no longer loses one of them.
+- Local data that cannot be read is kept as a copy instead of being erased.
+- SSH: clear time limits when the server or the key agent does not answer.
+
+### MongoDB and Redis
+
+- MongoDB: a URI without authSource signs in to its own database. Saved connections do not change.
+- Redis: an ACL user without a password signs in as that user, not as default.
+
+### MCP server
+
+- AI agents receive the hint, detail and position of a database error, and turning a connection off stops its running calls.
+
 ## 1.8.0 — 2027-01-02
 
 Tablyne v1.8.0 (beta). Bring your connections from other apps, edit many cells at once, and chart a whole table.
