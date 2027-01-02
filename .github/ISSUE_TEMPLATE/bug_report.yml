@@ -1,17 +1,19 @@
-name: 🐞 Bug report
-description: Something broken or behaving unexpectedly in Tablyne
+name: Bug report
+description: Something is broken or behaves unexpectedly
 labels: [bug]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping make Tablyne better!
-        **Do not paste AWS keys, tokens, or real table data** — mask anything sensitive.
+        Search the [existing issues](https://github.com/tablyne/feedback/issues) first. If yours is there, add your details to it.
+
+        **Never paste passwords, connection strings, cloud keys, tokens or real data.** Mask them in screenshots too.
   - type: input
     id: version
     attributes:
       label: Tablyne version
-      placeholder: e.g. 1.2.0 (Help → About)
+      description: Help → About Tablyne
+      placeholder: e.g. 1.7.5
     validations:
       required: true
   - type: dropdown
@@ -19,16 +21,41 @@ body:
     attributes:
       label: Operating system
       options:
-        - macOS
         - Windows
+        - macOS (Apple Silicon)
+        - macOS (Intel)
         - Linux
+    validations:
+      required: true
+  - type: dropdown
+    id: database
+    attributes:
+      label: Database
+      options:
+        - Not related to a database
+        - Amazon Athena
+        - Amazon DynamoDB
+        - Amazon Redshift
+        - Apache Cassandra / ScyllaDB
+        - Azure Cosmos DB
+        - ClickHouse
+        - Google BigQuery
+        - MongoDB
+        - MySQL / MariaDB
+        - PostgreSQL
+        - Redis / Valkey
+        - Snowflake
+        - SQL Server
+        - SQLite / Turso
+        - Trino / Presto
+        - Other
     validations:
       required: true
   - type: textarea
     id: what
     attributes:
       label: What happened?
-      description: A clear description of the bug, plus any error messages.
+      description: What you saw and the full error message, if there was one.
     validations:
       required: true
   - type: textarea
@@ -36,10 +63,17 @@ body:
     attributes:
       label: Steps to reproduce
       placeholder: |
-        1. Go to '...'
-        2. Click '...'
-        3. See error
+        1. Open …
+        2. Click …
+        3. The error appears
+    validations:
+      required: true
   - type: textarea
     id: expected
     attributes:
-      label: Expected behavior
+      label: What did you expect instead?
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Screenshots, database version, distribution or how you connect (SSH, TLS, SSO).
