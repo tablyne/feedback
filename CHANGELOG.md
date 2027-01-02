@@ -2,6 +2,47 @@
 
 All notable changes to Tablyne, newest first. Every release is a beta. Downloads and checksums: [Releases](https://github.com/tablyne/feedback/releases) or <https://tablyne.com/download/>.
 
+## 1.8.0 — 2027-01-02
+
+Tablyne v1.8.0 (beta). Bring your connections from other apps, edit many cells at once, and chart a whole table.
+
+### Connections
+
+- Import connections from TablePlus, Navicat and Beekeeper Studio, with SSH tunnel, TLS, color and folder when the source has them. Passwords are never read. Anything that cannot be read safely is skipped, and the list says why.
+- PostgreSQL and MySQL: import an Amazon RDS or Aurora endpoint from your AWS profile. Host, port, user, database and verified TLS are filled in; the password is up to you.
+- SSH: tokens such as %h in your ssh config work in HostName and IdentityFile, and the agent offers the key named in IdentityFile first.
+
+### Data grid
+
+- Fill selection: type a value and press Ctrl+Enter, or use the cell menu, to put it in every selected cell. The edits wait in review like any other. Not available in the MongoDB, Cosmos DB and Redis views.
+- Hide empty columns and fit the columns to the width, in the columns menu.
+- PostgreSQL: chart a grouping of the whole table, calculated by the database, straight from the grid.
+- If a row changes while you are typing in it, the edit is canceled with a message instead of landing on another row or on top of someone else's change.
+- If the connection drops during a save, Tablyne says the result is uncertain and locks a blind retry, so rows are not inserted twice (PostgreSQL, MySQL, SQL Server).
+- ClickHouse: pages sorted by a repeated value no longer skip or repeat rows.
+
+### Tabs
+
+- Pin a tab: it stays first, and Ctrl+W, middle click and Close others leave it open.
+
+### PostgreSQL and MySQL
+
+- Refresh a materialized view from the sidebar menu, with or without CONCURRENTLY. In Redshift, the menu opens the command in the console.
+- Maintenance runs only the command shown on screen, even right after you change an option.
+- Run as: counts, groupings, exports and related rows are read as the simulated user too.
+- Safe mode asks before EXPLAIN ANALYZE or ANALYZE of a statement that writes, in MariaDB, TiDB, Doris and ClickHouse.
+
+### DynamoDB
+
+- Importing DynamoDB JSON keeps string and number sets.
+- A bulk delete stops when the backup taken before it cannot hold every item.
+- Generated code for an index query includes the index name.
+- Undo in the grid also restores the value on screen.
+
+### Import
+
+- ZIP codes, phone numbers and codes with leading zeros stay text.
+
 ## 1.7.5 — 2026-12-27
 
 Tablyne v1.7.5 (beta). Much lighter on memory, above all on macOS.
